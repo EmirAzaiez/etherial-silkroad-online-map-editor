@@ -1,0 +1,98 @@
+// @ts-nocheck
+import { ToolManager } from '@/features/editor/map/tools/tool-manager';
+import { createMapRuntimeEditTools } from '@/features/editor/map/runtime/map-runtime-edit-tools';
+import { createMapRuntimeWorldTools } from '@/features/editor/map/runtime/map-runtime-world-tools';
+
+export function createMapRuntimeTools({
+    scene,
+    camera,
+    renderer,
+    canvas,
+    sceneCtx,
+    loader,
+    undoManager,
+    store,
+    setStatus,
+    recomputeNormalsPartial,
+    getTerrainHeightAt,
+    raycastTerrain,
+    raycastTerrainCached,
+    updateBrushPreview,
+    syncBorderVertices,
+    rebuildRegionTexture,
+    updateMinimapKeys,
+    updateDebugGrid,
+    setObjectsHidden,
+    isObjectsHidden,
+    loadingOverlay,
+    isDebugGridEnabled,
+    getTerrainMeshes,
+    makeBlockKey,
+    getBlockAt,
+    getBlocksInSquare,
+    createBlockGrid,
+    createBlockPlane,
+    envLighting,
+}) {
+    const toolManager = new ToolManager(sceneCtx);
+
+    const { objectTool, spawnTool, teleportTool, terrainTool, navmeshTool, shadowTool, regionTool } = createMapRuntimeEditTools({
+        toolManager,
+        scene,
+        camera,
+        renderer,
+        canvas,
+        sceneCtx,
+        loader,
+        undoManager,
+        store,
+        setStatus,
+        getTerrainHeightAt,
+        raycastTerrain,
+        raycastTerrainCached,
+        updateBrushPreview,
+        syncBorderVertices,
+        rebuildRegionTexture,
+        recomputeNormalsPartial,
+        updateMinimapKeys,
+        updateDebugGrid,
+        setObjectsHidden,
+        isObjectsHidden,
+        loadingOverlay,
+        isDebugGridEnabled,
+        getTerrainMeshes,
+    });
+
+    const { waterTool, envTool } = createMapRuntimeWorldTools({
+        toolManager,
+        scene,
+        sceneCtx,
+        loader,
+        store,
+        setStatus,
+        raycastTerrain,
+        raycastTerrainCached,
+        getTerrainMeshes,
+        setObjectsHidden,
+        isObjectsHidden,
+        makeBlockKey,
+        getBlockAt,
+        getBlocksInSquare,
+        createBlockGrid,
+        createBlockPlane,
+        envLighting,
+    });
+
+    return {
+        toolManager,
+        objectTool,
+        spawnTool,
+        teleportTool,
+        terrainTool,
+        waterTool,
+        navmeshTool,
+        envTool,
+        shadowTool,
+        regionTool,
+    };
+}

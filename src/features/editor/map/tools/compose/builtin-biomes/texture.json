@@ -1,0 +1,642 @@
+[
+  {
+    "id": "builtin-texture-biome:jangan-field",
+    "name": "Jangan Field",
+    "description": "Sampled 9 regions around (168, 94) — slope-stratified, winner-takes-all",
+    "layers": {
+      "flat": [
+        {
+          "id": 2,
+          "weight": 22699
+        },
+        {
+          "id": 6,
+          "weight": 11862
+        },
+        {
+          "id": 188,
+          "weight": 1718
+        },
+        {
+          "id": 7,
+          "weight": 1143
+        }
+      ],
+      "slope": [
+        {
+          "id": 175,
+          "weight": 4256
+        },
+        {
+          "id": 12,
+          "weight": 507
+        },
+        {
+          "id": 177,
+          "weight": 118
+        }
+      ],
+      "cliff": []
+    }
+  },
+  {
+    "id": "builtin-texture-biome:jangan-field-b",
+    "name": "Jangan Field 2",
+    "description": "Sampled 9 regions around (168, 94) — slope-stratified, winner-takes-all",
+    "layers": {
+      "flat": [
+        {
+          "id": 43,
+          "weight": 22699
+        },
+        {
+          "id": 261,
+          "weight": 11862
+        }
+      ],
+      "slope": [
+        {
+          "id": 175,
+          "weight": 4256
+        },
+        {
+          "id": 12,
+          "weight": 507
+        },
+        {
+          "id": 177,
+          "weight": 118
+        }
+      ],
+      "cliff": []
+    }
+  },
+  {
+    "id": "builtin-texture-biome:jangan-tiger-field",
+    "name": "Jangan Tiger Field",
+    "description": "Sampled 9 regions around (160, 94) — slope-stratified, winner-takes-all",
+    "layers": {
+      "flat": [
+        {
+          "id": 7,
+          "weight": 20898
+        },
+        {
+          "id": 264,
+          "weight": 7204
+        },
+        {
+          "id": 8,
+          "weight": 5909
+        },
+        {
+          "id": 12,
+          "weight": 3606
+        },
+        {
+          "id": 226,
+          "weight": 2258
+        },
+        {
+          "id": 265,
+          "weight": 1249
+        },
+        {
+          "id": 43,
+          "weight": 1079
+        },
+        {
+          "id": 6,
+          "weight": 111
+        }
+      ],
+      "slope": [],
+      "cliff": [
+        {
+          "id": 177,
+          "weight": 6910
+        },
+        {
+          "id": 175,
+          "weight": 5594
+        },
+        {
+          "id": 215,
+          "weight": 360
+        },
+        {
+          "id": 10,
+          "weight": 145
+        }
+      ]
+    }
+  },
+  {
+    "id": "builtin-texture-biome:downhang-field",
+    "name": "Downhang Field",
+    "description": "Sampled 9 regions around (158, 103) — slope-stratified, winner-takes-all",
+    "layers": {
+      "flat": [
+        {
+          "id": 206,
+          "weight": 40196
+        },
+        {
+          "id": 218,
+          "weight": 9125
+        },
+        {
+          "id": 260,
+          "weight": 6071
+        },
+        {
+          "id": 170,
+          "weight": 5904
+        },
+        {
+          "id": 194,
+          "weight": 3973
+        },
+        {
+          "id": 209,
+          "weight": 656
+        },
+        {
+          "id": 219,
+          "weight": 520
+        },
+        {
+          "id": 258,
+          "weight": 474
+        }
+      ],
+      "slope": [
+        {
+          "id": 233,
+          "weight": 2787
+        },
+        {
+          "id": 257,
+          "weight": 1902
+        },
+        {
+          "id": 217,
+          "weight": 162
+        },
+        {
+          "id": 199,
+          "weight": 65
+        }
+      ],
+      "cliff": [
+        {
+          "id": 259,
+          "weight": 118
+        }
+      ]
+    }
+  },
+  {
+    "id": "builtin-texture-biome:tarim-bassin-field",
+    "name": "Tarim Bassin Field",
+    "description": "Sampled 9 regions around (148, 92) — slope-stratified, winner-takes-all",
+    "layers": {
+      "flat": [
+        {
+          "id": 254,
+          "weight": 15810
+        },
+        {
+          "id": 257,
+          "weight": 10752
+        },
+        {
+          "id": 255,
+          "weight": 1213
+        },
+        {
+          "id": 200,
+          "weight": 815
+        },
+        {
+          "id": 220,
+          "weight": 58
+        }
+      ],
+      "slope": [],
+      "cliff": [
+        {
+          "id": 211,
+          "weight": 26247
+        }
+      ]
+    }
+  },
+  {
+    "id": "builtin-texture-biome:hotan-field",
+    "name": "Hotan Field",
+    "description": "Sampled 9 regions around (138, 94) — slope-stratified, winner-takes-all",
+    "layers": {
+      "flat": [
+        {
+          "id": 85,
+          "weight": 32563
+        },
+        {
+          "id": 87,
+          "weight": 13577
+        },
+        {
+          "id": 193,
+          "weight": 13146
+        },
+        {
+          "id": 86,
+          "weight": 5637
+        },
+        {
+          "id": 191,
+          "weight": 3039
+        },
+        {
+          "id": 253,
+          "weight": 1917
+        },
+        {
+          "id": 254,
+          "weight": 1512
+        },
+        {
+          "id": 82,
+          "weight": 569
+        }
+      ],
+      "slope": [],
+      "cliff": [
+        {
+          "id": 223,
+          "weight": 3771
+        },
+        {
+          "id": 222,
+          "weight": 40
+        }
+      ]
+    }
+  },
+  {
+    "id": "builtin-texture-biome:taklamakan-field",
+    "name": "Taklamakan Field",
+    "description": "Sampled 9 regions around (132, 102) — slope-stratified, winner-takes-all",
+    "layers": {
+      "flat": [
+        {
+          "id": 132,
+          "weight": 36619
+        },
+        {
+          "id": 151,
+          "weight": 9175
+        },
+        {
+          "id": 313,
+          "weight": 3758
+        },
+        {
+          "id": 140,
+          "weight": 2424
+        },
+        {
+          "id": 139,
+          "weight": 2125
+        },
+        {
+          "id": 137,
+          "weight": 1519
+        }
+      ],
+      "slope": [
+        {
+          "id": 307,
+          "weight": 2908
+        },
+        {
+          "id": 310,
+          "weight": 1767
+        },
+        {
+          "id": 312,
+          "weight": 223
+        }
+      ],
+      "cliff": [
+        {
+          "id": 308,
+          "weight": 1458
+        }
+      ]
+    }
+  },
+  {
+    "id": "builtin-texture-biome:karakoram-field",
+    "name": "Karakoram Field",
+    "description": "Sampled 9 regions around (127, 86) — slope-stratified, winner-takes-all",
+    "layers": {
+      "flat": [
+        {
+          "id": 104,
+          "weight": 42671
+        },
+        {
+          "id": 102,
+          "weight": 907
+        },
+        {
+          "id": 270,
+          "weight": 600
+        },
+        {
+          "id": 114,
+          "weight": 45
+        },
+        {
+          "id": 247,
+          "weight": 34
+        },
+        {
+          "id": 244,
+          "weight": 31
+        }
+      ],
+      "slope": [
+        {
+          "id": 228,
+          "weight": 822
+        },
+        {
+          "id": 103,
+          "weight": 595
+        },
+        {
+          "id": 227,
+          "weight": 439
+        },
+        {
+          "id": 109,
+          "weight": 210
+        },
+        {
+          "id": 110,
+          "weight": 88
+        },
+        {
+          "id": 99,
+          "weight": 32
+        }
+      ],
+      "cliff": [
+        {
+          "id": 224,
+          "weight": 10903
+        },
+        {
+          "id": 230,
+          "weight": 5101
+        }
+      ]
+    }
+  },
+  {
+    "id": "builtin-texture-biome:roc-mountain-field",
+    "name": "Roc Mountain Field",
+    "description": "Sampled 25 regions around (111, 91) — slope-stratified, winner-takes-all",
+    "layers": {
+      "flat": [
+        {
+          "id": 291,
+          "weight": 38623
+        },
+        {
+          "id": 271,
+          "weight": 11787
+        },
+        {
+          "id": 282,
+          "weight": 7193
+        },
+        {
+          "id": 293,
+          "weight": 6378
+        },
+        {
+          "id": 299,
+          "weight": 4922
+        },
+        {
+          "id": 292,
+          "weight": 2456
+        },
+        {
+          "id": 294,
+          "weight": 2382
+        },
+        {
+          "id": 290,
+          "weight": 2231
+        }
+      ],
+      "slope": [
+        {
+          "id": 278,
+          "weight": 2015
+        },
+        {
+          "id": 280,
+          "weight": 1642
+        }
+      ],
+      "cliff": [
+        {
+          "id": 279,
+          "weight": 52320
+        },
+        {
+          "id": 295,
+          "weight": 2544
+        },
+        {
+          "id": 239,
+          "weight": 327
+        },
+        {
+          "id": 242,
+          "weight": 315
+        }
+      ]
+    }
+  },
+  {
+    "id": "builtin-texture-biome:samarkand-field",
+    "name": "Samarkand Field",
+    "description": "Sampled 25 regions around (113, 105) — slope-stratified, winner-takes-all",
+    "layers": {
+      "flat": [
+        {
+          "id": 448,
+          "weight": 118892
+        },
+        {
+          "id": 451,
+          "weight": 19570
+        },
+        {
+          "id": 469,
+          "weight": 13493
+        },
+        {
+          "id": 447,
+          "weight": 9525
+        },
+        {
+          "id": 443,
+          "weight": 7280
+        },
+        {
+          "id": 449,
+          "weight": 5616
+        },
+        {
+          "id": 452,
+          "weight": 4387
+        },
+        {
+          "id": 450,
+          "weight": 1708
+        }
+      ],
+      "slope": [
+        {
+          "id": 465,
+          "weight": 18741
+        },
+        {
+          "id": 464,
+          "weight": 10296
+        }
+      ],
+      "cliff": []
+    }
+  },
+  {
+    "id": "builtin-texture-biome:constantinople-field",
+    "name": "Constantinople Field",
+    "description": "Sampled 25 regions around (73, 100) — slope-stratified, winner-takes-all",
+    "layers": {
+      "flat": [
+        {
+          "id": 360,
+          "weight": 57352
+        },
+        {
+          "id": 323,
+          "weight": 44756
+        },
+        {
+          "id": 362,
+          "weight": 17954
+        },
+        {
+          "id": 376,
+          "weight": 13398
+        },
+        {
+          "id": 350,
+          "weight": 12626
+        },
+        {
+          "id": 361,
+          "weight": 9628
+        },
+        {
+          "id": 136,
+          "weight": 8175
+        },
+        {
+          "id": 325,
+          "weight": 7266
+        }
+      ],
+      "slope": [
+        {
+          "id": 359,
+          "weight": 7761
+        },
+        {
+          "id": 329,
+          "weight": 5065
+        },
+        {
+          "id": 313,
+          "weight": 183
+        },
+        {
+          "id": 158,
+          "weight": 94
+        }
+      ],
+      "cliff": []
+    }
+  },
+  {
+    "id": "builtin-texture-biome:forest-of-sorrow-field",
+    "name": "Forest of Sorrow Field",
+    "description": "Sampled 25 regions around (71, 107) — slope-stratified, winner-takes-all",
+    "layers": {
+      "flat": [
+        {
+          "id": 339,
+          "weight": 110606
+        },
+        {
+          "id": 347,
+          "weight": 16072
+        },
+        {
+          "id": 342,
+          "weight": 15437
+        },
+        {
+          "id": 341,
+          "weight": 13638
+        },
+        {
+          "id": 155,
+          "weight": 12775
+        },
+        {
+          "id": 156,
+          "weight": 10216
+        },
+        {
+          "id": 348,
+          "weight": 9355
+        },
+        {
+          "id": 340,
+          "weight": 5783
+        }
+      ],
+      "slope": [
+        {
+          "id": 279,
+          "weight": 12248
+        },
+        {
+          "id": 322,
+          "weight": 952
+        }
+      ],
+      "cliff": []
+    }
+  }
+]

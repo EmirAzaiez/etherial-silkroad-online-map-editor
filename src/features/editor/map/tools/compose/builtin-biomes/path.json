@@ -1,0 +1,170 @@
+[
+  {
+    "id": "builtin-path-biome:jangan-field",
+    "name": "Jangan Field",
+    "description": "Worn dirt road across Jangan plains with a sprinkled inner mix.",
+    "main": [
+      5
+    ],
+    "submain": [
+      4
+    ],
+    "border": [
+      1
+    ],
+    "subborder": [],
+    "widthCells": 4
+  },
+  {
+    "id": "builtin-path-biome:jangan-tiger",
+    "name": "Jangan Tiger",
+    "description": "Dust trail across Jangan tiger fields.",
+    "main": [
+      11
+    ],
+    "submain": [],
+    "border": [
+      9
+    ],
+    "subborder": [],
+    "widthCells": 4
+  },
+  {
+    "id": "builtin-path-biome:downhang",
+    "name": "Downhang Field",
+    "description": "Worn dust path across the Downhang plains.",
+    "main": [
+      205
+    ],
+    "submain": [],
+    "border": [
+      203
+    ],
+    "subborder": [],
+    "widthCells": 4
+  },
+  {
+    "id": "builtin-path-biome:tarim-bassin",
+    "name": "Tarim Bassin Field",
+    "description": "Tarim Bassin dust road with a sprinkled inner mix.",
+    "main": [
+      256
+    ],
+    "submain": [
+      203
+    ],
+    "border": [
+      161
+    ],
+    "subborder": [],
+    "widthCells": 5
+  },
+  {
+    "id": "builtin-path-biome:hotan",
+    "name": "Hotan Field",
+    "description": "Sandy Hotan road bordered by darker earth.",
+    "main": [
+      154
+    ],
+    "submain": [],
+    "border": [
+      80
+    ],
+    "subborder": [],
+    "widthCells": 4
+  },
+  {
+    "id": "builtin-path-biome:taklamakan",
+    "name": "Taklamakan Field",
+    "description": "Loose sand track through the Taklamakan ruins.",
+    "main": [
+      150
+    ],
+    "submain": [],
+    "border": [],
+    "subborder": [],
+    "widthCells": 3
+  },
+  {
+    "id": "builtin-path-biome:karakoram",
+    "name": "Karakoram Field",
+    "description": "Karakoram dust path edged with mountain stone.",
+    "main": [
+      243
+    ],
+    "submain": [],
+    "border": [
+      231
+    ],
+    "subborder": [],
+    "widthCells": 4
+  },
+  {
+    "id": "builtin-path-biome:roc",
+    "name": "Roc Field",
+    "description": "Rocky-mountain dust trail.",
+    "main": [
+      275
+    ],
+    "submain": [],
+    "border": [
+      277
+    ],
+    "subborder": [],
+    "widthCells": 4
+  },
+  {
+    "id": "builtin-path-biome:samarkand",
+    "name": "Samarkand Field",
+    "description": "Samarkand dust road, soft edges into Central Asia plains.",
+    "main": [
+      438
+    ],
+    "submain": [],
+    "border": [
+      455
+    ],
+    "subborder": [],
+    "widthCells": 4
+  },
+  {
+    "id": "builtin-path-biome:constantinople",
+    "name": "Constantinople Field",
+    "description": "Constantinople-area paved stone road.",
+    "main": [
+      321
+    ],
+    "submain": [],
+    "border": [],
+    "subborder": [],
+    "widthCells": 4
+  },
+  {
+    "id": "builtin-path-biome:constantinople-south",
+    "name": "Constantinople South Field",
+    "description": "Dusty south-Constantinople road with stone inclusions and stone edges.",
+    "main": [
+      352
+    ],
+    "submain": [
+      328
+    ],
+    "border": [
+      328
+    ],
+    "subborder": [],
+    "widthCells": 5
+  },
+  {
+    "id": "builtin-path-biome:constantinople-top",
+    "name": "Constantinople Top Field",
+    "description": "Paved stone road of the upper Constantinople fields.",
+    "main": [
+      343
+    ],
+    "submain": [],
+    "border": [],
+    "subborder": [],
+    "widthCells": 4
+  }
+]

@@ -1,0 +1,86 @@
+# Builds the desktop app. A Windows .exe can only be produced on Windows, so
+# the installer comes from CI rather than from a developer's Mac.
+#
+# Run it from the Actions tab (workflow_dispatch), or push a v* tag to get a
+# draft release with every platform's installer attached.
+#
+# Shipping an update: bump the version in package.json AND src-tauri/tauri.conf.json,
+# tag it (git tag v0.2.0 && git push --tags), then publish the draft release the
+# run creates. Publishing is not optional: /releases/latest ignores drafts, so
+# the updater endpoint 404s until the release is out of draft. Installed copies
+# pick it up on their next launch.
+name: Desktop build
+
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      # latest.json is built by read-modify-write on the release asset, so the
+      # three jobs must not touch it at the same time or one platform's entry
+      # gets clobbered.
+      max-parallel: 1
+      matrix:
+        include:
+          - os: windows-latest      # -> .exe (NSIS) + .msi
+          - os: macos-latest        # -> .app + .dmg (Apple silicon)
+          - os: ubuntu-22.04        # -> .AppImage + .deb
+    runs-on: ${{ matrix.os }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+
+      # WebKitGTK and friends; Windows and macOS ship their webview already.
+      - name: Install Linux dependencies
+        if: matrix.os == 'ubuntu-22.04'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev libappindicator3-dev librsvg2-dev patchelf
+
+      - run: npm ci
+
+      - uses: tauri-apps/tauri-action@v0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Signs the update artifacts. Without the private key the build still
+          # produces installers, but no latest.json, so the in-app updater sees
+          # nothing. The secret holds the key file's contents, not a path.
+          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+          # The key was generated without a password. An unset secret resolves to
+          # an empty string, which is what the CLI expects, so leave this alone
+          # unless you regenerate the key with a real password.
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+        with:
+          tagName: ${{ github.ref_type == 'tag' && github.ref_name || '' }}
+          releaseName: Ethereal Map Editor ${{ github.ref_name }}
+          releaseDraft: true
+          prerelease: false
+          # Publishes latest.json next to the installers; that file is the
+          # endpoint the app polls on startup.
+          uploadUpdaterJson: true
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: installers-${{ matrix.os }}
+          path: |
+            src-tauri/target/release/bundle/nsis/*.exe
+            src-tauri/target/release/bundle/msi/*.msi
+            src-tauri/target/release/bundle/dmg/*.dmg
+            src-tauri/target/release/bundle/appimage/*.AppImage
+            src-tauri/target/release/bundle/deb/*.deb
+          if-no-files-found: ignore
